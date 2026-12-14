@@ -1,4 +1,4 @@
-name: ListMyBucket
+name: List My Bucket
 
 on:
   workflow_dispatch:
